@@ -1,3 +1,9 @@
 .DS_Store
 *(Autosaved)*
 env
+.venv
+
+# gftools builder intermediates
+sources/.ninja_log
+sources/build.ninja
+sources/instance_ufos/
